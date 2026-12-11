@@ -1,0 +1,8 @@
+{
+  "name": "kisa-net",
+  "version": "1.0.0",
+  "description": "Claude Code'un kısa, net ve Türkçe cevap vermesini sağlayan çıktı stili. Daha az çıktı tokeni.",
+  "author": { "name": "kisa-net katkıcıları" },
+  "license": "MIT",
+  "keywords": ["turkce", "kisa", "token", "output-style"]
+}
