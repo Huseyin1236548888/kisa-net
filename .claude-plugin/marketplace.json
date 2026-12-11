@@ -1,0 +1,8 @@
+{
+  "name": "kisa-net-pazari",
+  "description": "Kısa ve net Türkçe cevap stili",
+  "owner": { "name": "kisa-net katkıcıları" },
+  "plugins": [
+    { "name": "kisa-net", "source": "./", "description": "Kısa ve net cevap stili. Daha az token." }
+  ]
+}
